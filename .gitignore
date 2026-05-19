@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Raw corpus data — never commit (large + contains scraped PII)
+~/audience-foundation/
+
+# Config — never commit (contains API keys)
+~/.audience-foundation-config.json
+~/.audience-foundation-config/
+
+# Local config overrides
+.env
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
